@@ -53,7 +53,8 @@ The build goes in these steps: `nasm` assembles the loader, `ld` links it into `
 
 To check it worked I ran `make run-log` and looked at the register dump in `logQ.txt`. `eax` is set first thing in `loader`, so the log shows `EAX=CAFEBABE`.
 
-![logQ.txt showing EAX=CAFEBABE](screenshots/p1_task1.png)
+[logQ.txt showing EAX=CAFEBABE]<img width="595" height="197" alt="Screenshot 2026-12-02 234534" src="https://github.com/user-attachments/assets/2567ff02-6f25-474d-8344-00b5a3e9cc24" />
+
 
 ## Task 2: Calling C from assembler
 
@@ -76,7 +77,8 @@ I also wrote `factorial` and `gcd`. The C code is compiled as freestanding, with
 
 In the terminal the `sum` command calls `sum_of_three`, which is what the screenshot shows.
 
-![sum command calling C](screenshots/p1_task2.png)
+[sum command calling C]<img width="468" height="125" alt="Screenshot 2026-12-02 233326" src="https://github.com/user-attachments/assets/2d73a9f7-ccca-4051-86ac-aa56610808e7" />
+
 
 ## Task 3: Framebuffer driver
 
@@ -109,7 +111,7 @@ The functions that make up the 2D API:
 
 I ran it with qemu in curses mode, which draws the text screen inside the terminal. To quit that, I connect with `telnet localhost 45454` and type `quit`.
 
-![framebuffer text, colours and numbers](screenshots/p1_task3.png)
+![framebuffer text, colours and numbers]<img width="259" height="148" alt="Screenshot 2026-12-02 234932" src="https://github.com/user-attachments/assets/4eade725-e5f2-42ee-a97e-8de3c23cc4b8" />
 
 ---
 
