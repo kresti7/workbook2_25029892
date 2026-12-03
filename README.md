@@ -143,7 +143,8 @@ else                    { /* push and fb_write_char */ }
 
 The keyboard sends scan codes (set 1), not ASCII. Bit 7 is set when a key is released, so releases are ignored. Extended keys send a `0xE0` prefix, which I skip. Backspace only removes characters on the current line, so it never erases the prompt.
 
-![typing and backspace](screenshots/p2_task1.png)
+[typing and backspace]<img width="300" height="121" alt="Screenshot 2026-12-02 235925" src="https://github.com/user-attachments/assets/57e57f0b-430a-47e2-b5b8-59b51721146a" />
+
 
 ## Task 2: Input buffer API (`getc`, `readline`)
 
@@ -168,7 +169,8 @@ while (head == tail) wait_for_interrupt();   // sti; hlt; cli
 
 The check and the sleep must happen without an interrupt slipping in between, otherwise a key could arrive after the check and before the `hlt`, and the wake-up would be lost. `sti` only takes effect after the next instruction, so `sti; hlt` is safe: the interrupt can only arrive once the CPU is halted. This also means `getc` blocks the CPU instead of spinning in a loop.
 
-![readline in use](screenshots/p2_task2.png)
+[readline in use]<img width="469" height="77" alt="Screenshot 2026-12-03 000318" src="https://github.com/user-attachments/assets/09db50e3-b576-40c2-afcb-97c1d275e0e4" />
+
 
 ## Task 3: Terminal
 
@@ -195,7 +197,8 @@ What each command does:
 | `demo`     | shows the framebuffer features (colours, numbers) in one go   |
 | `shutdown` | stops the machine                                             |
 
-![terminal with several commands](screenshots/p2_task3.png)
+[terminal with several commands]<img width="570" height="224" alt="Screenshot 2026-12-03 000352" src="https://github.com/user-attachments/assets/42048f98-3bbe-49f1-9c65-770afa59e731" />
+
 
 ## Reflection
 
